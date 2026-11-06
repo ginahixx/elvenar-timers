@@ -19,6 +19,7 @@ A small Windows app that shows **every production timer in your Elvenar city in 
 - **Treasures and video treasures** waiting in your city, so you know to go looking.
 - **Neighborly help you can give**: fellowship members and neighbors, grouped by when they're ready.
 - **Guardians**: ready, active or on cooldown, with the real cooldown time.
+- **A taskbar badge** with how many are ready, so you can see at a glance when to switch back to the game.
 - **Search** across everything: type "ready", "early", "help", a building or a product.
 
 Who can you help next? Search "help":
@@ -64,6 +65,8 @@ Nothing else is downloaded or installed. You do not need Python. SmartScreen onl
 
 Countdowns tick live. Collecting a building in the app's game window updates its row. Collections made in another browser or on mobile show up after you reload the game page. Type in the Search box above the table to show only matching rows: it searches every column as shown, so "early", "ready", "active" or a booster name work as well as building names, products and locations. Rows join or leave the results as their countdown text changes. Clear shows everything again. Ready buildings stay on top. Event buildings that produce several things at once list the extra outputs in the "Bonus production" column.
 
+The app's taskbar icon shows a small green badge with how many of the rows currently shown are ready, up to 9 and then 9+. It follows the Search box, so a search for "mill" counts only ready mills. There is no badge when nothing shown is ready, or while the timers aren't current (city not loaded, game window closed).
+
 Extra things in the table:
 
 - **Queues** (barracks, Magic Academy): Remaining shows the current item and the whole queue, e.g. `0m 23s · all 5h 12m`; Finishes shows both clock times.
@@ -71,10 +74,10 @@ Extra things in the table:
 - **Random rewards** (e.g. Genie, Bubblebeat Galleon): Bonus production lists what the building could give, e.g. `could be: 5,800 Marble · 3 Knowledge Points · Broken Shards`.
 - **Spell left**: time left on a spell cast on that building.
 - **Spire of Eternity**: next round countdown, or READY when the round is open.
-- **Tournament**: provinces grouped by stars and unlock time (rounded up to 5 minutes); an unfought province shows "open". Appears after you open the world map.
-- **Treasures** and **Video treasure**: how many are in your city right now, so you know to go looking. Each clears when you collect it or watch the video in the app's game window.
+- **Tournament**: provinces grouped by stars and unlock time (rounded up to 5 minutes); an unfought province shows "open". Appears after you open the world map. A group adds to the taskbar number when its countdown runs out; provinces that are already available when you open the world map (for example ones you can't afford yet) stay green but aren't counted.
+- **Treasures** and **Video treasure**: how many are in your city, so you know to go looking. New ones appear as they spawn. Each clears when you collect it or watch the video in the app's game window; one collected in another browser still shows until you reload the game.
 - **Help fellowship** / **Help neighbors**: when you can give neighborly help again, grouped by the hour, with player names in Base. Fellowship shows straight away; neighbors appear after you open the world map. Helping someone (one at a time or with Help all) moves them into their cooldown right away.
-- **Guardians**: ready, active (with the cooldown that follows, e.g. `active, then 6h cooldown`) or cooldown. When the active time ends the row switches to the real cooldown countdown. While one is active, the others show their own state: "ready" (not green, since only one can be active, but you can unsummon) or their cooldown.
+- **Guardians**: ready, active (with the cooldown that follows, e.g. `active, then 6h cooldown`) or cooldown. When the active time ends the row switches to the real cooldown countdown. While one is active, the others show their own state: "ready" (not green, since only one can be active, but you can unsummon) or their cooldown. A ready guardian shows green in the list but never adds to the taskbar number, since guardians are summoned on purpose rather than collected.
 
 ## If something looks wrong
 
