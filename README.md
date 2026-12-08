@@ -73,6 +73,7 @@ Extra things in the table:
 - **Early collection** (e.g. Weeping Willow): Remaining adds `early in 1h 10m`, then `early now` with a pale green row; the row turns full green when the whole cycle is done.
 - **Random rewards** (e.g. Genie, Bubblebeat Galleon): Bonus production lists what the building could give, e.g. `could be: 5,800 Marble · 3 Knowledge Points · Broken Shards`.
 - **Spell left**: time left on a spell cast on that building.
+- **Magic Academy crafting**: a second Magic Academy row, type "crafting", with what you're crafting in Base (e.g. `Broken Shards`) and its countdown. It turns green when the craft is done and goes away once you collect it. The Academy's own production row has type "produce".
 - **Spire of Eternity**: next round countdown, or READY when the round is open.
 - **Tournament**: provinces grouped by stars and unlock time (rounded up to 5 minutes); an unfought province shows "open". Appears after you open the world map. A group adds to the taskbar number when its countdown runs out; provinces that are already available when you open the world map (for example ones you can't afford yet) stay green but aren't counted.
 - **Treasures** and **Video treasure**: how many are in your city, so you know to go looking. New ones appear as they spawn. Each clears when you collect it or watch the video in the app's game window; one collected in another browser still shows until you reload the game.
